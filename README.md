@@ -2,9 +2,9 @@
 
 **An unofficial remaster of the 1996 adventure game Normality.** Neutropolis, repainted. Fun is still prohibited.
 
-[![Watch the teaser](pictures/preview.webp)](teaser.mp4)
+[![Watch the teaser](pictures/preview.webp)](https://www.youtube.com/watch?v=5hi-2Palk2k)
 
-**[Watch the teaser with sound](teaser.mp4)** (1 minute)
+**[Watch the teaser on YouTube](https://www.youtube.com/watch?v=5hi-2Palk2k)** (1 minute)
 
 ## What is this?
 
