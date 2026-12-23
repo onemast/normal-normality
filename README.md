@@ -45,7 +45,7 @@ Same spot, 1996 on the left, now on the right.
 - See usable inventory items in Kent's hands
 
 **QoL enhancements**
-- Quick save and load, plus manual named saves
+- Quick save and load, manual named saves and autosaves
 - New inventory, map and a to-do list
 - Original cutscenes are upscaled and skippable
 
