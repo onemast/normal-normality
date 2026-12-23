@@ -1,6 +1,6 @@
 ![Normal Normality](pictures/banner.jpg)
 
-**An unofficial fan remaster of the 1996 adventure game Normality.** Neutropolis, repainted. Fun is still prohibited.
+**An unofficial remaster of the 1996 adventure game Normality.** Neutropolis, repainted. Fun is still prohibited.
 
 [![Watch the teaser](pictures/preview.webp)](teaser.mp4)
 
