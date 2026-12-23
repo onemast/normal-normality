@@ -68,7 +68,7 @@ Same spot, 1996 on the left, now on the right.
 
 | | |
 |---|---|
-| **Remastered** | Kent's apartment, the window cleaner's cradle and the street outside |
+| **Remastered** | Kent's apartment, Dai's cradle and the street outside |
 | **In the game, still with the 1996 pictures** | The rest of the story, up to the credits |
 | **Next** | The remaining places, one at a time |
 
