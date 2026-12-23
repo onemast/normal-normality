@@ -81,7 +81,7 @@ Yes, you must bring your own copy of the game in order to play (CD, GOG or Steam
 Not yet. This page is here to show the progress.
 
 **How is it made?**
-By one fan, with a lot of help from AI. The code and the new art are made with Claude. The cutscenes and a few original pictures are upscaled with AI.
+By a one-person team, with help from AI, but with very strict quality control and own code input where possible and needed.
 
 ## Legal
 
