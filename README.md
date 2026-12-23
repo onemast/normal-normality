@@ -49,7 +49,7 @@ Same spot, 1996 on the left, now on the right.
 - New inventory, map and a to-do list
 - Original cutscenes are upscaled and skippable
 
-**Back from the cutting room**
+**Restored cut content**
 - Recorded lines, items and a puzzle step that were left unused in the 1996 game are back in, like the pipe in Kent's bathroom
 
 ## Screenshots
@@ -67,8 +67,7 @@ Same spot, 1996 on the left, now on the right.
 
 | | |
 |---|---|
-| **Remastered** | Kent's apartment, Dai's cradle and the street outside |
-| **In the game, still with the 1996 pictures** | The rest of the story, up to the credits |
+| **In the game, still with the 1996 graphics** | The rest of the story, up to the credits |
 | **Next** | The remaining places, one at a time |
 
 Coming soon. There is no date yet.
