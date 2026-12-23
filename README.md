@@ -33,11 +33,10 @@ Same spot, 1996 on the left, now on the right.
 ## What's new
 
 **The world**
-- In the finished places, furniture and items are real 3D models, no more flat pictures
-- Walls, signs and posters there are redrawn, sharp in widescreen
-- New lighting, with street lamps, neon and a city skyline at night
-- Things move: the lava lamp, the fans, the washing machine, the TV pages
-- Cars drive by, and the Norms have parked a van outside
+- Objects are real 3D models instead of sprites
+- Textures are upscaled
+- New lighting
+- More life in dead areas, like cars driving by in the street
 
 **The controls**
 - Mouse and keyboard like any first person game: walk, run, jump and crouch
