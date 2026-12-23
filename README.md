@@ -26,10 +26,6 @@ Same spot, 1996 on the left, now on the right.
 
 ![The bathroom in 1996 and now](pictures/bathroom.jpg)
 
-**The Plasma Cinema**
-
-![The Plasma Cinema in 1996 and now](pictures/plasma-cinema.jpg)
-
 **TV Heaven**
 
 ![TV Heaven in 1996 and now](pictures/tv-heaven.jpg)
