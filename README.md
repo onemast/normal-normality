@@ -77,9 +77,6 @@ Coming soon. There is no date yet.
 **Do I need the original game?**
 Yes, you must bring your own copy of the game in order to play (CD, GOG or Steam). This project will not include the original game files.
 
-**Is it free?**
-Yes.
-
 **Can I play it now?**
 Not yet. This page is here to show the progress.
 
