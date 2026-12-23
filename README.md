@@ -8,7 +8,7 @@
 
 ## What is this?
 
-Kent Knutson's grey, over-policed city, rebuilt in a modern engine (Godot). The story, the voices and the jokes are the original ones. The world around them is being remade room by room.
+Kent Knutson's grey, over-policed city, rebuilt in a modern engine (Godot). The story, the voices and the jokes are the original ones. The world around them is being remade room by room, true to the original.
 
 ## Before and after
 
@@ -56,7 +56,7 @@ Same spot, 1996 on the left, now on the right.
 - Cutscenes upscaled, and you can skip them
 
 **Back from the cutting room**
-- Voice lines and items that were left unused in the 1996 game are back in
+- Recorded lines, items and a puzzle step that were left unused in the 1996 game are back in, like the pipe in Kent's bathroom
 
 ## Screenshots
 
@@ -67,6 +67,7 @@ Same spot, 1996 on the left, now on the right.
 | ![A Norm van](pictures/norm-van.jpg) | ![The kitchen](pictures/kitchen-3d.jpg) |
 | ![The window cleaner](pictures/window-cleaner.jpg) | ![The keybinds](pictures/keybinds.jpg) |
 | ![TV Heaven](pictures/tv-heaven-street.jpg) | ![The main road at night](pictures/road.jpg) |
+| ![The restored pipe in the bathroom](pictures/cut-content.jpg) | ![Road blocks in the street](pictures/stay-normal.jpg) |
 
 ## Where it stands
 
@@ -76,12 +77,12 @@ Same spot, 1996 on the left, now on the right.
 | **In the game, still with the 1996 pictures** | The rest of the story, up to the credits |
 | **Next** | The remaining places, one at a time |
 
-This is work in progress. There is no release date yet.
+Coming soon. There is no date yet.
 
 ## Questions
 
 **Do I need the original game?**
-Yes. You will need your own copy. This project will not include the original game's files.
+Yes. You must own a copy (CD, GOG or Steam). This project will not include the original game's files.
 
 **Is it free?**
 Yes.
