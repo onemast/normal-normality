@@ -44,11 +44,10 @@ Same spot, 1996 on the left, now on the right.
 - Rebindable keys
 - See usable inventory items in Kent's hands
 
-**The comfort**
-- Save anywhere, with named saves, quick save and quick load
+**QoL enhancements**
+- Quick save and load, plus manual named saves
 - New inventory, map and a to-do list
-- Subtitles, volume for sounds, voices and music, antialiasing and frame limit
-- Cutscenes upscaled, and you can skip them
+- Original cutscenes are upscaled and skippable
 
 **Back from the cutting room**
 - Recorded lines, items and a puzzle step that were left unused in the 1996 game are back in, like the pipe in Kent's bathroom
