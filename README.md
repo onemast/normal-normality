@@ -34,7 +34,7 @@ Same spot, 1996 on the left, now on the right.
 
 **The world**
 - Objects are real 3D models instead of sprites
-- Textures are upscaled
+- Textures are redrawn in high resolution
 - New lighting
 - More life in dead areas, like cars driving by in the street
 
