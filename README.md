@@ -46,7 +46,8 @@ Kent Knutson's grey, over-policed city, rebuilt in a modern engine (Godot). The 
 
 **QoL enhancements**
 - Quick save and load, manual named saves and autosaves
-- New inventory, map and a to-do list
+- New inventory and map
+- Quest log with your next steps and optional tasks
 - Original cutscenes are upscaled and skippable
 
 **Restored cut content**
