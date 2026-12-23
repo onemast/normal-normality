@@ -78,7 +78,7 @@ Coming soon.
 Yes, you must bring your own copy of the game in order to play (CD, GOG or Steam). This project will not include the original game files.
 
 **How is it made?**
-By a one-person team, with help from AI, but with very strict quality control and own code input where possible and needed.
+By a one-person team, with help from AI, but with very strict quality control and own code input where needed.
 
 ## Legal
 
