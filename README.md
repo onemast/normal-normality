@@ -39,10 +39,10 @@ Same spot, 1996 on the left, now on the right.
 - More life in dead areas, like cars driving by in the street
 
 **The controls**
-- Mouse and keyboard like any first person game: walk, run, jump and crouch
-- Left click uses, right click picks up, middle click looks
-- Every key can be changed, two keys for each action
-- You see what Kent holds in his hands
+- Full first person mouse and keyboard support
+- Ability to jump and crouch
+- Rebindable keys
+- See usable inventory items in Kent's hands
 
 **The comfort**
 - Save anywhere, with named saves, quick save and quick load
