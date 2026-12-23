@@ -70,7 +70,7 @@ Kent Knutson's grey, over-policed city, rebuilt in a modern engine (Godot). The 
 | **In the game, still with the 1996 graphics** | The rest of the story, up to the credits |
 | **Next** | The remaining places, one at a time |
 
-Coming soon. There is no date yet.
+Coming soon.
 
 ## Questions
 
