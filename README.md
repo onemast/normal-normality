@@ -4,7 +4,7 @@
 
 [![Watch the teaser](pictures/preview.webp)](https://www.youtube.com/watch?v=5hi-2Palk2k)
 
-**[Watch the teaser on YouTube](https://www.youtube.com/watch?v=5hi-2Palk2k)** (1 minute)
+**[Watch the teaser on YouTube](https://www.youtube.com/watch?v=5hi-2Palk2k)**
 
 ## What is this?
 
