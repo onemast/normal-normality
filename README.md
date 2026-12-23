@@ -12,7 +12,7 @@ Kent Knutson's grey, over-policed city, rebuilt in a modern engine (Godot). The 
 
 ## Before and after
 
-Same spot, 1996 on the left, now on the right.
+1996 on the left, remaster on the right.
 
 **Kent's living room**
 
