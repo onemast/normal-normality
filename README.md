@@ -12,7 +12,7 @@ Kent Knutson's grey, over-policed city, rebuilt in a modern engine (Godot). The 
 
 ## Progress
 
-Every place can be played to the credits. A checkmark means it is remastered, the others still have their 1996 graphics.
+Each location is being carefully and meticulously remastered.
 
 | Place | Remastered |
 |---|:---:|
