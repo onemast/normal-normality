@@ -10,6 +10,37 @@
 
 Kent Knutson's grey, over-policed city, rebuilt in a modern engine (Godot). The story, the voices and the jokes are the original ones. The world around them is being remade room by room, true to the original.
 
+## Progress
+
+Every place can be played to the credits. A checkmark means it is remastered, the others still have their 1996 graphics.
+
+| Place | Remastered |
+|---|:---:|
+| Kent's apartment | ✅ |
+| Dai's cradle | ✅ |
+| The street | ✅ |
+| Plush-Rest factory, outside | ✅ |
+| Plush-Rest factory, reception | ✅ |
+| Plush-Rest factory, the works | ✅ |
+| Plush-Rest factory, air ducts | ✅ |
+| Landing at Kent's door | ✅ |
+| TV station |  |
+| M.I.N.T. Mall | ✅ |
+| Ordinary Outpost |  |
+| Laboratory |  |
+| Processing |  |
+| Jail |  |
+| Above the TV shop |  |
+| Power station |  |
+| The street after the explosion |  |
+| M.I.N.T. Mall, painted yellow | ✅ |
+| Docks |  |
+| Rebel hideout |  |
+| Mood filter |  |
+| Stadium |  |
+| Sewer |  |
+| Missile room |  |
+
 ## Before and after
 
 1996 on the left, remaster on the right.
@@ -63,16 +94,6 @@ Kent Knutson's grey, over-policed city, rebuilt in a modern engine (Godot). The 
 | ![The window cleaner](pictures/window-cleaner.jpg) | ![The keybinds](pictures/keybinds.jpg) |
 | ![TV Heaven](pictures/tv-heaven-street.jpg) | ![The main road at night](pictures/road.jpg) |
 | ![The restored pipe in the bathroom](pictures/cut-content.jpg) | ![Road blocks in the street](pictures/stay-normal.jpg) |
-
-## Where it stands
-
-| | |
-|---|---|
-| **Remastered** | Kent's apartment, Dai's cradle and the street outside |
-| **In the game, still with the 1996 graphics** | The rest of the story, up to the credits |
-| **Next** | The remaining places, one at a time |
-
-Coming soon.
 
 ## Questions
 
