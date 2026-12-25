@@ -35,7 +35,7 @@ Each location is being carefully and meticulously remastered.
 | The street after the explosion |  |
 | M.I.N.T. Mall, painted yellow | ✅ |
 | Docks |  |
-| Rebel hideout |  |
+| Rebel hideout | ✅ |
 | Mood filter |  |
 | Stadium |  |
 | Sewer |  |
